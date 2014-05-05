@@ -7,4 +7,7 @@ Some references:
 * [The Minnesota Daily](http://www.mndaily.com) is the student newspaper for the University of Minnesota. The site is a Pressflow 6 application running on Amazon Web Services. We use yas3fs to share uploaded images, PDFs of the paper, and other uploaded files between nodes.
 * [bitsofinfo](https://github.com/bitsofinfo) is looking to leverage yas3fs as the shared filesystem for cluster app nodes in large GSLB'd installation of [Liferay Portal server](https://www.liferay.com/documentation/liferay-portal/6.1/user-guide/-/ai/liferay-clusteri-2). yas3fs will hopefully serve as the gateway to this globally distributed file-store, while providing local "CDN like" benefits to each app node via yas3fs's caching and peer node awareness feature via SNS.
 
+Tools:
+* https://github.com/bitsofinfo/yas3fs-cluster-tester
+
 Thanks for sharing!
