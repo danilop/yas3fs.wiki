@@ -10,5 +10,6 @@ Some references:
  
 Tools:
 * https://github.com/bitsofinfo/yas3fs-cluster-tester
+* https://github.com/bitsofinfo/s3-bucket-loader
 
 Thanks for sharing!
