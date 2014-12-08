@@ -6,7 +6,7 @@ sudo easy_install pip
   
 sudo pip install yas3fs
 
-2) Create a topic in SNS and take note for the topic ARN
+2) Create a topic in SNS and take note of the topic ARN
 
 3) Create a SQS queue for **every EC2 instance** joining the cluster
 
