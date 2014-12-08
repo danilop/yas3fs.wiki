@@ -12,7 +12,7 @@ sudo pip install yas3fs
 
 4) Subscribe **every queue** created in step 3 to the SNS topic created in step 2
 
-5) edit /etc/fuse.conf on every EC2 instance removing the leading # on the user_allow_other
+5) edit /etc/fuse.conf on every EC2 instance removing the leading # on the row containing user_allow_other
 
 6) create the folder where the S3 bucket will be mounted
 
