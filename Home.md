@@ -10,7 +10,8 @@ Some references:
 * Gsped is a web application B2B (sorry not publicly available right now, we'll offer a self service version sometimes next year) to manage shipments with express couriers (creating awbs, tracking goods etc). We have started the migration to AWS cloud and we use yas3fs to sync two ftp servers (in DNS failover mode) with the batch machine which updates shipments status.
  
 Tools:
-* https://github.com/bitsofinfo/yas3fs-cluster-tester
-* https://github.com/bitsofinfo/s3-bucket-loader
+* https://github.com/ewah/yas3fs-test (unit tests for yas3fs)
+* https://github.com/bitsofinfo/yas3fs-cluster-tester (yas3fs cluster test harness)
+* https://github.com/bitsofinfo/s3-bucket-loader (for massive file imports into S3)
 
 Thanks for sharing!
